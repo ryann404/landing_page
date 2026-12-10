@@ -157,8 +157,8 @@ body{
     background: #ffffff;
     border-radius: 20px;
     height: 535px;
-    display: flex;
-    width: 700px;
+    /* display: flex; */
+    width: 500px;
     margin-left: 50px;
     height: 500px;
 }
@@ -173,4 +173,13 @@ body{
     text-align: center;
     font-size: 25px;
     justify-content: center;
+}
+.userDepoimento{
+    font-size: 40px;
+    margin-top: 40px;
+}
+.fraseDepoimento{
+    margin-top: 40px;
+    font-size: 30px;
+    font-weight: 350;
 }
