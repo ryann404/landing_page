@@ -35,6 +35,14 @@
     margin-left: 10%;
     margin-right: 10%;
     color: #f3f3f3;
+    transition: 0.3s ease-in-out;
+}
+.links a:hover{
+    color: #ffd310;
+}
+.links a.escolhido:hover{
+    color: #ffffff;
+    background-color: #e8913b;
 }
 a{
     text-decoration: none;
