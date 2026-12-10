@@ -1,0 +1,168 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Caacupe+One&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+.cabecalho{
+    /* height: 10%; */
+    /* background: #E60000; */
+    background-image: url('pngCabecalho.png');
+    background-repeat: repeat-x; /* Repete só pros lados */
+    background-size: auto 100%;
+    min-height: 19vh;
+    position: sticky;
+    width: 100%;
+    filter: drop-shadow(0 0 20px #000000a1); 
+
+}
+.pngCabecalho{
+    width: 400px;
+    height: 20%;
+    position:fixed;
+    top: 0;
+}
+.navegacao{
+    text-align: center;
+    justify-content: space-between;
+    display: flex;
+}
+.links, .redesSociais{
+    margin-top: 1.9%;
+    margin-left: 10%;
+    margin-right: 10%;
+    color: #f3f3f3;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    padding: 9px;
+}
+.escolhido{
+    transition: 0.5s ease-in-out;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    background: #e83b3b;
+}
+.redesSociais a{
+    font-size: 15px;
+    border-radius: 20px;
+    border: 2px solid #fff;
+    margin-left: 2px;
+    transition: 0.2s ease-in;
+}
+.whatsapp:hover{
+    color: #25D366;
+    border: 4px solid #25D366;
+}
+.facebook:hover{
+    color: #1877F2;
+    border: 4px solid #1877F2;
+}
+.instagram:hover{
+    border: 4px solid #fff4d4;
+    color: #ffefc2;
+    border-radius: 20px;
+}
+.tiktok:hover{
+    color: #000;
+    border: 4px solid #000;
+}
+body{
+    background: linear-gradient(45deg, #F77E00, #FFB700);
+    height: 100%;
+}
+.secaoSuperior{
+    justify-content: center;
+    display: flex;
+    /* margin-bottom: 50px; */
+}
+.aDivLa{
+    /* border: 2px solid #fff;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #F77E00;
+    width: 80%;
+    border-radius: 20px; */
+    /* display: flex; */
+    height: 500px;
+}
+.sacolaFruta{
+    width: 550px;
+    height: 600px;
+    margin-left: 65%;
+}
+.frase{
+    color: #f3f3f3;
+    margin-top: 5%;
+    position: absolute;
+    left: 70px;
+    font-size: 87px;
+}
+.inicioSecaoInferior{
+    background-image: url('pngInferiorRecortado.png');
+    background-repeat: repeat-x; /* Repete só pros lados */
+    background-size: auto 100%;
+    min-height: 19vh;
+    position: sticky;
+    width: 100%;
+    transform: rotate(180deg);
+    z-index: 100;
+    padding-bottom: 50px;
+    /* padding: 40px; */
+  filter: drop-shadow(0 15px 15px #000000a1);
+}
+.subtitulo{
+    color: #f3f3f3;
+    margin-top: 30%;
+    position: absolute;
+    left: 20%;
+    font-size: 22px;
+    font-weight: 400;
+}
+.secaoInferior{
+    background: #F46500;
+    width: 100%;
+    height: 600px;
+    border-top: 2px solid #fff;
+    display: flex;   
+}
+.secaoMapa{
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+.tituloInferior{
+    text-align: center;
+    color: #fff4d4;
+    font-size: 55px;
+}
+.mapa{
+    padding: 15px;
+    border: 2px solid #fff;
+    background: #ffffff;
+    border-radius: 20px;
+    height: 535px;
+    display: flex;
+    width: 700px;
+    margin-left: 50px;
+    height: 500px;
+}
+.rodape{
+    width: 100%;
+    height: 50px;
+    background: #FFB700;
+    border-top: 2px solid #fff4d4;
+}
+.rodapeTextinho{
+    color: #f3f3f3;
+    text-align: center;
+    font-size: 25px;
+    justify-content: center;
+}
